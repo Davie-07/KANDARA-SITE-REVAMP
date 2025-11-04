@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Kandara Technical and Vocational College">
+    <title>Contact Us - Kandara TVC</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Kandara TVC Logo" onerror="this.style.display='none'">
+                <span>Kandara TVC</span>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#about">About <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="about.html#profile">Profile</a></li>
+                        <li><a href="about.html#history">College History</a></li>
+                        <li><a href="about.html#location">Location</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#management">Management <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="management.html#bog">Board of Governance</a></li>
+                        <li><a href="management.html#principal">Principal</a></li>
+                        <li><a href="management.html#admin">Administration</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="programs.html">Academics <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="programs.html">All Programs</a></li>
+                        <li><a href="programs.html#civil">Building & Civil Engineering</a></li>
+                        <li><a href="programs.html#business">Business Management</a></li>
+                        <li><a href="programs.html#it">Information Technology</a></li>
+                        <li><a href="programs.html#electrical">Electrical Engineering</a></li>
+                        <li><a href="programs.html#mechanical">Mechanical Engineering</a></li>
+                    </ul>
+                </li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="http://portal.kandaratech.ac.ke/" target="_blank" class="btn btn-primary">Student Portal</a>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We're here to help and answer your questions</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2>We'd Love to Hear From You</h2>
+                <p>Have questions about our programs? We're here to help!</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-cards">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Our Location</h3>
+                            <p>Kandara Town<br>
+                            Murang'a County<br>
+                            Kenya</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Phone Numbers</h3>
+                            <p>Main Office: <a href="tel:+254XXXXXXXXX">+254 XXX XXX XXX</a></p>
+                            <p>Admissions: <a href="tel:+254XXXXXXXXX">+254 XXX XXX XXX</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Email Address</h3>
+                            <p>General Inquiries:<br>
+                            <a href="mailto:info@kandaratech.ac.ke">info@kandaratech.ac.ke</a></p>
+                            <p>Admissions:<br>
+                            <a href="mailto:admissions@kandaratech.ac.ke">admissions@kandaratech.ac.ke</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Working Hours</h3>
+                            <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+                            <p>Saturday: 9:00 AM - 1:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 25px; color: var(--text-dark);">Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="admissions">Admissions Inquiry</option>
+                                <option value="programs">Program Information</option>
+                                <option value="fees">Fees & Payments</option>
+                                <option value="attachments">Industrial Attachment</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us how we can help you..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="map-container">
+            <!-- Replace with actual Google Maps embed -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.0!2d37.0!3d-0.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwNDgnMDAuMCJTIDM3wrAwMCcwMC4wIkU!5e0!3m2!1sen!2ske!4v1234567890"
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="content-section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="info-box">
+                    <h3>When do admissions open?</h3>
+                    <p>We have two intake periods: January and May. Applications typically open 2-3 months before each intake. Visit our <a href="admissions.html" style="color: var(--primary-color); font-weight: 600;">Admissions page</a> for current application deadlines.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>What are the minimum entry requirements?</h3>
+                    <p>Entry requirements vary by program level. For certificates, you need KCSE D plain or equivalent. For diplomas, KCSE C- or relevant certificate. Check specific program requirements on our <a href="programs.html" style="color: var(--primary-color); font-weight: 600;">Programs page</a>.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Do you offer accommodation?</h3>
+                    <p>Yes, we have both male and female hostels on campus. We also maintain a list of approved off-campus accommodations for students who prefer that option.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>How can I apply?</h3>
+                    <p>You can apply online through our application portal or visit the admissions office in person. Download the application form from our <a href="admissions.html" style="color: var(--primary-color); font-weight: 600;">Admissions page</a> or apply directly through the online portal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Kandara TVC</h3>
+                    <p>Nurturing Technical Skills & Competence for Kenya's workforce development.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Student Resources</h4>
+                    <ul>
+                        <li><a href="http://portal.kandaratech.ac.ke/" target="_blank">Student Portal</a></li>
+                        <li><a href="admissions.html#requirements">Application Requirements</a></li>
+                        <li><a href="admissions.html#attachment">Industrial Attachment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kandara, Murang'a County, Kenya</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+254 716 819 330</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@kandaratech.ac.ke</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025/26 Kandara Technical and Vocational College. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
